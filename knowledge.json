@@ -1,0 +1,5 @@
+[
+  {"id":"hours","text":"Our demonstration office opens Monday to Friday, 9 AM to 5 PM.","keywords":["hours","open","opening"],"escalate":false},
+  {"id":"booking","text":"For an appointment or booking, a team member must confirm availability. No appointment has been created.","keywords":["appointment","booking","book","reserve","reservation"],"escalate":true},
+  {"id":"services","text":"Our demonstration services include IT support and website setup.","keywords":["services","support","website"],"escalate":false}
+]
